@@ -1,0 +1,365 @@
+[
+  {
+    "id": "intern-what",
+    "category": "Internships",
+    "questions": [
+      "What is an internship?",
+      "What does an internship involve?",
+      "Explain internships to me",
+      "Why should students do internships?",
+      "What is an internship and why do students do it?"
+    ],
+    "answer": "An internship is a short, supervised work placement (usually 1-6 months) where you apply your studies to real tasks. It builds practical skills, a professional network and often leads to a job offer."
+  },
+  {
+    "id": "intern-find",
+    "category": "Internships",
+    "questions": [
+      "How do I find an internship?",
+      "Where can I search for internships?",
+      "How to get an internship as a student",
+      "Which sites list internship openings?",
+      "How can I land an internship?",
+      "How to apply for internships"
+    ],
+    "answer": "Search company career pages, LinkedIn, Internshala and your college placement cell. Message alumni, join hackathons and open-source projects, and apply early: many openings close within weeks."
+  },
+  {
+    "id": "intern-nonexp",
+    "category": "Internships",
+    "questions": [
+      "Can I get an internship with no experience?",
+      "I am a fresher, can I apply for internships?",
+      "Do I need prior experience to intern?",
+      "How to get an internship without experience"
+    ],
+    "answer": "Yes. Internships are meant for beginners. Show personal projects, GitHub work, coursework and certifications instead of job experience, and explain clearly what you want to learn."
+  },
+  {
+    "id": "intern-paid",
+    "category": "Internships",
+    "questions": [
+      "Are internships paid?",
+      "Should I accept an unpaid internship?",
+      "How much stipend do interns get?",
+      "Is it okay to work for free as an intern?",
+      "Do interns get a salary?"
+    ],
+    "answer": "Many are paid, some are unpaid, and stipends vary by company and city. An unpaid role can still be worth it if it gives mentorship, real projects or a strong certificate. Avoid ones that only offer menial work."
+  },
+  {
+    "id": "intern-convert",
+    "category": "Internships",
+    "questions": [
+      "How can I convert my internship into a full-time job?",
+      "How do I get a job offer after internship?",
+      "Will my internship lead to a permanent position?",
+      "Tips to get a pre-placement offer from an internship",
+      "Can I turn my internship into a job?"
+    ],
+    "answer": "Deliver your tasks on time, ask for feedback, take ownership beyond your assigned work, document what you built and tell your manager you want to join full-time before the internship ends."
+  },
+  {
+    "id": "place-what",
+    "category": "Placements",
+    "questions": [
+      "What is campus placement?",
+      "How does campus recruitment work?",
+      "Explain the placement process",
+      "What happens during placement season?"
+    ],
+    "answer": "Campus placement is when companies visit your college to hire final-year students. It typically has registration, an eligibility check, an aptitude or coding test, technical and HR interviews, and then offers."
+  },
+  {
+    "id": "place-eligible",
+    "category": "Placements",
+    "questions": [
+      "What is the eligibility criteria for placements?",
+      "Is there a minimum CGPA for campus placement?",
+      "Can I sit for placements with a backlog?",
+      "What marks do I need to be eligible for companies?",
+      "Am I eligible for placements with a backlog?"
+    ],
+    "answer": "Each company sets its own criteria, commonly a minimum CGPA or percentage (often 60-70%) and no active backlogs. Check the company's eligibility notice on your placement portal early."
+  },
+  {
+    "id": "place-prepare",
+    "category": "Placements",
+    "questions": [
+      "How should I prepare for campus placements?",
+      "What is the placement preparation plan?",
+      "How to get ready for placement season",
+      "When should I start preparing for placements?"
+    ],
+    "answer": "Start 6-8 months ahead: practise aptitude and coding problems weekly, revise core subjects, build two or three solid projects, polish your resume and do mock interviews."
+  },
+  {
+    "id": "place-offcampus",
+    "category": "Placements",
+    "questions": [
+      "What is off-campus placement?",
+      "How do I apply for jobs off campus?",
+      "I missed campus placements, what now?",
+      "Difference between on-campus and off-campus hiring"
+    ],
+    "answer": "Off-campus means applying directly to companies outside your college drive: through job portals, referrals, hiring challenges and walk-ins. It takes more self-effort but covers many more companies."
+  },
+  {
+    "id": "place-offer",
+    "category": "Placements",
+    "questions": [
+      "Can I reject a placement offer?",
+      "What should I do if I get multiple offers?",
+      "Is it okay to decline a job offer?",
+      "Can I switch after accepting a campus offer?"
+    ],
+    "answer": "You can, but check your college's placement policy first: some colleges allow only one offer or restrict further drives. If you decline, do it politely and in writing, and as early as possible."
+  },
+  {
+    "id": "resume-write",
+    "category": "Resumes",
+    "questions": [
+      "How do I write a good resume?",
+      "What should a fresher resume contain?",
+      "What sections should a resume have?",
+      "How to make a resume for a student",
+      "What should I put in my resume?"
+    ],
+    "answer": "Use sections in this order: contact details, education, skills, projects, internships, achievements. Keep it to one page, use clean formatting, and describe each project with what you built and the result."
+  },
+  {
+    "id": "resume-length",
+    "category": "Resumes",
+    "questions": [
+      "How long should my resume be?",
+      "Should a resume be one page or two?",
+      "What is the ideal resume length?",
+      "Can my CV be two pages?"
+    ],
+    "answer": "One page is ideal for students and freshers. Use two pages only if you have substantial work experience."
+  },
+  {
+    "id": "resume-ats",
+    "category": "Resumes",
+    "questions": [
+      "What is an ATS resume?",
+      "How to pass applicant tracking systems",
+      "Why does my resume get rejected automatically?",
+      "How do I make my resume ATS friendly?"
+    ],
+    "answer": "An ATS is software that scans resumes for keywords before a human sees them. Use a simple single-column layout, standard headings, and the keywords from the job description. Avoid images, tables and fancy fonts."
+  },
+  {
+    "id": "resume-projects",
+    "category": "Resumes",
+    "questions": [
+      "How do I describe projects in my resume?",
+      "What projects should I put on my resume?",
+      "How to write project descriptions",
+      "Should I add college projects to my CV?"
+    ],
+    "answer": "For each project give a title, the tech stack, and 2-3 bullet points starting with action verbs that state the outcome (e.g. 'Built a Flask chatbot answering 30 FAQs with 90% accuracy'). Add a GitHub link."
+  },
+  {
+    "id": "resume-gap",
+    "category": "Resumes",
+    "questions": [
+      "How do I explain a gap in my resume?",
+      "I have a career gap, what should I write?",
+      "Is a study gap a problem for jobs?",
+      "How to handle a break in education or work",
+      "Is a gap year bad for hiring?"
+    ],
+    "answer": "Be honest and brief. State the reason in one line (health, family, preparation, upskilling) and show what you learned or built in that time, such as courses and projects."
+  },
+  {
+    "id": "interview-prepare",
+    "category": "Interview Preparation",
+    "questions": [
+      "How do I prepare for an interview?",
+      "What is the best way to get ready for a job interview?",
+      "Interview preparation tips",
+      "How should I practise for interviews?",
+      "How to crack interviews?"
+    ],
+    "answer": "Research the company and role, revise fundamentals of your core subjects, review your own projects in depth, practise common questions aloud and do mock interviews with a friend or mentor."
+  },
+  {
+    "id": "interview-tell",
+    "category": "Interview Preparation",
+    "questions": [
+      "How to answer tell me about yourself?",
+      "What should I say in my self introduction?",
+      "Best introduction for an interview",
+      "Tell me about yourself sample answer"
+    ],
+    "answer": "Give a 60-90 second summary: who you are (course and college), your key skills and projects, and why you want this role. Keep it relevant, structured and don't recite your resume line by line."
+  },
+  {
+    "id": "interview-hr",
+    "category": "Interview Preparation",
+    "questions": [
+      "What are common HR interview questions?",
+      "What do HR rounds ask?",
+      "How to answer strengths and weaknesses",
+      "Why should we hire you answer"
+    ],
+    "answer": "Expect: tell me about yourself, strengths and weaknesses, why this company, where you see yourself in five years and why we should hire you. Prepare honest, specific answers with examples."
+  },
+  {
+    "id": "interview-technical",
+    "category": "Interview Preparation",
+    "questions": [
+      "How do I prepare for technical interviews?",
+      "What topics are asked in a technical round?",
+      "Technical interview questions for freshers",
+      "What should I revise for coding interviews?"
+    ],
+    "answer": "Revise data structures and algorithms, OOP, DBMS, operating systems and networks basics, plus the technologies in your resume. Be ready to explain every project you listed, including design choices."
+  },
+  {
+    "id": "interview-nervous",
+    "category": "Interview Preparation",
+    "questions": [
+      "How can I stop being nervous in interviews?",
+      "I get anxious during interviews, what should I do?",
+      "How to build confidence before an interview",
+      "Tips to handle interview fear"
+    ],
+    "answer": "Practise out loud with mock interviews, sleep well, arrive early, and pause to think before answering. It's fine to say 'let me think for a moment'. Nervousness drops quickly with repetition."
+  },
+  {
+    "id": "interview-dontknow",
+    "category": "Interview Preparation",
+    "questions": [
+      "What if I don't know the answer in an interview?",
+      "How to handle a question I cannot answer",
+      "What to do when I am stuck in a technical question",
+      "Is it okay to say I don't know?"
+    ],
+    "answer": "Be honest. Say you're not sure, then explain what you do know or how you would work it out. Interviewers value clear thinking and honesty over bluffing."
+  },
+  {
+    "id": "career-choose",
+    "category": "Career Paths",
+    "questions": [
+      "How do I choose a career path?",
+      "Which career is right for me?",
+      "How to decide what to do after graduation",
+      "I am confused about my career"
+    ],
+    "answer": "List what you enjoy, what you're good at and what the market needs. Try small projects or internships in two or three fields, then double down on the one you like most. Your first job doesn't lock you in."
+  },
+  {
+    "id": "career-software",
+    "category": "Career Paths",
+    "questions": [
+      "How do I become a software developer?",
+      "What skills are needed for a software engineer?",
+      "Roadmap to become a developer",
+      "How to start a career in software development"
+    ],
+    "answer": "Learn one language well (Python, Java or JavaScript), then data structures and algorithms, Git, databases and one framework. Build 2-3 real projects, publish them on GitHub and apply for internships."
+  },
+  {
+    "id": "career-ai",
+    "category": "Career Paths",
+    "questions": [
+      "How do I start a career in AI or machine learning?",
+      "What do I need to learn to become an AI engineer?",
+      "Roadmap for data science",
+      "How to get into artificial intelligence",
+      "I want to become a machine learning engineer",
+      "How to become an ML engineer"
+    ],
+    "answer": "Build a base in Python, statistics, linear algebra and data handling (NumPy, pandas), then learn machine learning with scikit-learn and deep learning with PyTorch. Finish end-to-end projects like this one."
+  },
+  {
+    "id": "career-masters",
+    "category": "Career Paths",
+    "questions": [
+      "Should I do a master's degree or take a job?",
+      "Is higher studies better than working?",
+      "MS or MBA after engineering?",
+      "Job or further education after graduation"
+    ],
+    "answer": "A job gives income and experience; further study helps for research, specialised roles or changing fields. Choose study only with a clear goal, and consider working 1-2 years first."
+  },
+  {
+    "id": "career-switch",
+    "category": "Career Paths",
+    "questions": [
+      "Can I switch to IT from a non-IT background?",
+      "How to change career into tech",
+      "Can a non-CS graduate get a software job?",
+      "Transition from mechanical to software"
+    ],
+    "answer": "Yes. Many do. Learn programming fundamentals, build a portfolio, and target roles that value your background. Bootcamps, online courses and internships help prove your skills."
+  },
+  {
+    "id": "job-skills",
+    "category": "Job Preparation",
+    "questions": [
+      "Which skills are most in demand?",
+      "What skills do employers look for?",
+      "What should I learn to get a job?",
+      "Top skills for freshers"
+    ],
+    "answer": "Employers look for problem solving, solid programming fundamentals, communication, teamwork and the ability to learn quickly. Cloud basics, Git, databases and some AI familiarity add an edge."
+  },
+  {
+    "id": "job-linkedin",
+    "category": "Job Preparation",
+    "questions": [
+      "How do I build a good LinkedIn profile?",
+      "Is LinkedIn important for job search?",
+      "What should I put on my LinkedIn?",
+      "How to network on LinkedIn"
+    ],
+    "answer": "Use a clear photo and headline (role + skills), a short about section, listed projects and skills. Connect with alumni and recruiters, and share your project work. Many openings are filled through referrals."
+  },
+  {
+    "id": "job-github",
+    "category": "Job Preparation",
+    "questions": [
+      "How should I use GitHub for jobs?",
+      "Do recruiters check GitHub?",
+      "What should be in my GitHub portfolio?",
+      "How to build a project portfolio"
+    ],
+    "answer": "Pin your best 3-4 repositories, each with a README (what it does, screenshots, setup steps) and clean, commented code. Commit regularly: it shows consistency."
+  },
+  {
+    "id": "job-aptitude",
+    "category": "Job Preparation",
+    "questions": [
+      "How do I prepare for aptitude tests?",
+      "What does an online assessment include?",
+      "Aptitude practice for placements",
+      "How to clear the first screening test"
+    ],
+    "answer": "Practise quantitative aptitude, logical reasoning, verbal ability and basic coding questions with timed mock tests. Focus on accuracy first, then speed."
+  },
+  {
+    "id": "job-offer-negotiate",
+    "category": "Job Preparation",
+    "questions": [
+      "How do I negotiate salary?",
+      "Can freshers negotiate their salary?",
+      "What salary should I ask for?",
+      "How to discuss compensation with HR"
+    ],
+    "answer": "Research market pay for the role and city, stay polite and give reasons based on your skills. Freshers have limited room, so also consider learning opportunities, location and growth."
+  },
+  {
+    "id": "job-rejection",
+    "category": "Job Preparation",
+    "questions": [
+      "How do I handle job rejection?",
+      "I keep getting rejected, what should I do?",
+      "Why am I not getting interview calls?",
+      "What to do after failing an interview"
+    ],
+    "answer": "Rejection is normal. Ask for feedback, note which round you failed, and improve that area. Review your resume for clarity and keywords, and keep applying consistently."
+  }
+]

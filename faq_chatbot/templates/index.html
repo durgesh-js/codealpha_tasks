@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#05060f">
+  <meta name="description" content="CareerPilot: an FAQ galaxy for internships, placements, resumes, interviews and careers.">
+  <title>CareerPilot: Career &amp; Placement FAQ Galaxy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Decorative background: animated starfield (canvas, see galaxy.js) + nebula glows (CSS) -->
+  <canvas id="galaxy" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <div class="shell">
+    <!-- ===== Sidebar: brand, reset, constellations (topics) ===== -->
+    <aside id="sidebar" class="sidebar" aria-label="Topics">
+      <div class="brand">
+        <span class="orb" aria-hidden="true"></span>
+        <span class="brand-name">CareerPilot</span>
+      </div>
+      <button id="new-chat" class="new-chat" type="button">
+        <span aria-hidden="true">✦</span> Back to the galaxy
+      </button>
+      <p class="side-label">Constellations</p>
+      <nav id="topics" class="topics"></nav>
+    </aside>
+    <div id="scrim" class="scrim"></div>
+
+    <!-- ===== Main area ===== -->
+    <main class="main">
+      <header class="bar">
+        <button id="menu-btn" class="icon-btn" type="button" aria-label="Open topics menu" aria-controls="sidebar" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <span class="bar-title">CareerPilot</span>
+        <span class="bar-sub">FAQ Galaxy</span>
+      </header>
+
+      <!-- The scrolling area. aria-live: screen readers announce new answers. -->
+      <section id="feed" class="feed" aria-live="polite" aria-label="Questions and answers">
+        <div id="hero" class="hero">
+          <h1>Explore the <span class="grad">career galaxy</span></h1>
+          <p>Pick a planet to browse its questions, or search the galaxy below.</p>
+          <div id="planets" class="planets"></div>
+          <div id="starlist" class="starlist" hidden></div>
+        </div>
+      </section>
+
+      <form id="chat-form" class="composer" autocomplete="off">
+        <svg class="search-ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label for="question" class="sr-only">Search the FAQ galaxy</label>
+        <textarea id="question" rows="1" maxlength="500" placeholder="Search the galaxy, e.g. “how to write a resume”" required></textarea>
+        <span id="counter" class="counter" aria-hidden="true"></span>
+        <button id="send-btn" type="submit" aria-label="Search" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='galaxy.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
