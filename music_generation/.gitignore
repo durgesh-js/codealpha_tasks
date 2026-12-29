@@ -1,0 +1,21 @@
+.venv/
+# private working notes (not for the repo)
+CLAUDE.md
+LEARNING_PLAN.md
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.pytest_cache/
+data/*
+!data/.gitkeep
+!data/SOURCES.md
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+!outputs/sample*.mid
+*.pt
+*.pth
